@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "hellsing_guns",
+  "version": "${version}",
+  "name": "Hellsing Guns (.454 Casull & 13mm Jackal)",
+  "description": "Adds Hellsing .454 Casull and 13mm Jackal with hold-left-click rapid fire, dual-wield alternating fire, and R-key Inverted Cross pentagram reload using the player's real Minecraft arms.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hellsing.guns.HellsingGunsMod"
+    ],
+    "client": [
+      "com.hellsing.guns.HellsingGunsClient"
+    ]
+  },
+  "mixins": [
+    "hellsing_guns.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "geckolib": ">=4.4"
+  }
+}
